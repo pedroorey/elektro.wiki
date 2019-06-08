@@ -63,3 +63,5 @@ void loop() {
   }
 </pre>
 
+### Serial Monitor
+<img src="https://github.com/pedroorey/elektro/blob/master/monitorserie1.PNG?raw=true" height="300" width="">
